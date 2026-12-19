@@ -439,7 +439,8 @@ class FinalPackageTests(unittest.TestCase):
             'scripts/current_source_check.py': 'adef0ecd3b00f8498a5325893cb7697e563c8f513bd3b4e6a073d414c8adbc88',
             # The same reviewed 2.71.3 archive is pinned to its upstream source commit.
             'policy.json': '26a5512fabd8fea4747cad3a23a3944d648171cd3376cb7d973efbcf90825a37',
-            '.github/workflows/android.yml': '4dbee3059faab00e11935d374035583e24c13553ded5059004569a95be8cdeef',
+            # Windows runners without unzip use the pinned flutter-action v2 tar.exe fallback.
+            '.github/workflows/android.yml': 'a3ffe3a1483288955334a0a8c498aec2f1ac4d79330ced8857b006f11314bde2',
             'scripts/native_recovery_check_observation.py': '4e58d0e18482cb8bbcc993c10fecde23e257b194f7d9b9f6d2d5e8d793b7f490',
         }
         for path, digest in hashes.items():
